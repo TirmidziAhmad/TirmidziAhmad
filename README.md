@@ -77,10 +77,10 @@
 ---
 
 ### 🧑‍💻 About Me
-- 🔭 **Currently working on:** `[Project Name]` — *a brief 1-line description*
-- 🌱 **Currently learning:** `[e.g., Docker, System Design, or Microservices]`
+- 🔭 **Currently working on:** `My self` — *a brief 1-line description*
+- 🌱 **Currently learning:** `[ Docker, System Design, or Microservices]`
 - 💬 **Ask me about:** React, Next.js, Vue, Laravel, or REST APIs
-- ⚡ **Fun fact:** `[Add something personal, e.g., Powered by coffee and late-night debugging]`
+- ⚡ **Fun fact:** `[Powered by coffee and late-night debugging]`
 
 ---
 
@@ -120,12 +120,12 @@
 ### 📊 GitHub Stats
 
 <div align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true" alt="GitHub Stats" />
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&langs_count=8&theme=tokyonight&hide_border=true" alt="Top Languages" />
+  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=TirmidziAhmad&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true" alt="GitHub Stats" />
+  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=TirmidziAhmad&layout=compact&langs_count=8&theme=tokyonight&hide_border=true" alt="Top Languages" />
 </div>
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com/?user=YOUR_USERNAME&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+  <img src="https://streak-stats.demolab.com/?user=TirmidziAhmad&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 </div>
 
 ---
@@ -133,10 +133,10 @@
 ### 🐍 Contribution Activity
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_USERNAME&theme=tokyo-night&hide_border=true" alt="Contribution Graph" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=TirmidziAhmad&theme=tokyo-night&hide_border=true" alt="Contribution Graph" />
 </div>
 
 ---
 
 ### 📊 GitHub Stats
-*(Replace `YOUR_USERNAME` with your actual GitHub handle)*
+*(Replace `TirmidziAhmad` with your actual GitHub handle)*
